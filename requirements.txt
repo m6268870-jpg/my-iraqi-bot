@@ -1,0 +1,4 @@
+telethon
+g4f
+flask
+gunicorn
